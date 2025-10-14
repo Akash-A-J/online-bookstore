@@ -1,1 +1,3 @@
 This is to introduce the bookstore and its mission
+
+the services will be provided at the help button
